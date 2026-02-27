@@ -1,21 +1,12 @@
-"""Lists.
-
-# @see: https://www.learnpython.org/en/Lists
-# @see: https://docs.python.org/3/tutorial/introduction.html
-# @ee: https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
-
-Python knows a number of compound data types, used to group together
-other values. The most versatile is the list, which can be written as a
-list of comma-separated values (items) between square brackets. Lists
-might contain items of different types, but usually the items all have
-the same type.
+"""
+LISTS.
 """
 
 import pytest
 
 
 def test_list_type():
-    """List type."""
+    """ List type. """
 
     # Lists are very similar to arrays. They can contain any type of variable, and they can contain
     # as many variables as you wish. Lists can also be iterated over in a very simple manner.
@@ -76,7 +67,7 @@ def test_list_type():
 
 
 def test_list_methods():
-    """Test list methods."""
+    """ Test list methods. """
 
     fruits = ['orange', 'apple', 'pear', 'banana', 'kiwi', 'apple', 'banana']
 
